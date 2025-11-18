@@ -1,0 +1,6 @@
+@DIAZAPILAB13_HostAddress = http://localhost:5191
+
+GET {{DIAZAPILAB13_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
